@@ -7,10 +7,11 @@ The frontend communicates with a secure Spring Boot backend that handles authent
 🧪 Test User Accounts
 
 Admin
-• 📧 admin@claimpilot.com
-• 🔑 admin123
+
+• 📧 admin@claimpilot.com - 🔑 admin123
 
 Adjusters
+
 • 📧 adjuster@claimpilot.com — 🔑 adjuster123
 
 ⸻
@@ -26,15 +27,21 @@ Adjusters
 ☁️ Cloud Deployment:
 
 🔹 Frontend (Vercel)
+
 • Deployed at: https://claim-pilot-frontend.vercel.app
 
 🔹 Backend (AWS EC2)
+
 • git clone https://github.com/freeheart110/ClaimPilot.git
+
 • API Base URL: https://claimpilot.duckdns.org/api
+
 • Deployed on: Amazon EC2 instance
 
 🔹 Database (AWS RDS)
+
 • Hosted on: Amazon RDS (PostgreSQL)
+
 ⸻
 
 To run the Frontend (Next.js) locally:
@@ -44,6 +51,7 @@ Requirements: Node.js 18+
 # Clone and navigate
 
 git clone https://github.com/freeheart110/ClaimPilot-Frontend.git
+
 cd ClaimPilot-Frontend
 
 # Install dependencies
@@ -67,20 +75,29 @@ https://github.com/freeheart110/ClaimPilot
 ⸻
 
 ✨ Key Features
+
 • 📝 Policyholder Access
+
 -- Submit new claims without login
+
 -- Real-time claim tracking without login
 
 • 🔐 Role-Based Access Control
+
 -- Admin: Manage system, assign claims, view audit logs
+
 -- Adjuster: View & update assigned claims
 
 • 📜 Audit Trail
+
 -- Automatically logs all claim changes with timestamps and user info
 
 • ⚖️ Adjuster Assignment
+
 -- Auto-assignment based on workload
+
 -- Manual reassignment by Admin
 
 • ⚙️ REST API with Swagger Docs
+
 -- Accessible via /swagger-ui.html on the backend
