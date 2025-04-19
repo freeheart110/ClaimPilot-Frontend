@@ -1,6 +1,6 @@
 🚀 ClaimPilot - Insurance Claim Management System
 
-ClaimPilot is a responsive and modern web application built with Next.js and Tailwind CSS, designed to streamline the management of auto insurance claims. The frontend provides a seamless user experience for Admins and Adjusters, offering real-time claim tracking, secure file uploads, interactive dashboards, and detailed audit trail views.
+ClaimPilot is a responsive and modern web application built with Next.js and Tailwind CSS, designed to streamline the management of auto insurance claims. The frontend provides a seamless user experience for Admins and Adjusters, offering real-time claim tracking, claim management, and detailed audit trail views.
 
 The frontend communicates with a secure Spring Boot backend that handles authentication, data processing, and business logic.
 
