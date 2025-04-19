@@ -1,52 +1,86 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-User admin = User.builder()
-.firstName("Alice")
-.lastName("Admin")
-.email("admin@claimpilot.com")
-.password(passwordEncoder.encode("admin123"))
-('james.bond@claimpilot.com', 'James', 'Bond', 'adjuster123', 'ADJUSTER'),
-('clark.kent@claimpilot.com', 'Clark', 'Kent', 'adjuster123', 'ADJUSTER'),
-('diana.prince@claimpilot.com', 'Diana', 'Prince', 'adjuster123', 'ADJUSTER'),
-('tony.stark@claimpilot.com', 'Tony', 'Stark', 'adjuster123', 'ADJUSTER');
-User adjuster = User.builder()
-.firstName("Bob")
-.lastName("Adjuster")
-.email("adjuster@claimpilot.com")
-.password(passwordEncoder.encode("adjuster123"))
-.role(Role.ADJUSTER)
-.build();
+🚀 ClaimPilot - Insurance Claim Management System
 
-## Getting Started
+ClaimPilot is a responsive and modern web application built with Next.js and Tailwind CSS, designed to streamline the management of auto insurance claims. The frontend provides a seamless user experience for Admins and Adjusters, offering real-time claim tracking, secure file uploads, interactive dashboards, and detailed audit trail views.
 
-First, run the development server:
+The frontend communicates with a secure Spring Boot backend that handles authentication, data processing, and business logic.
 
-```bash
+🧪 Test User Accounts
+
+Admin
+• 📧 admin@claimpilot.com
+• 🔑 admin123
+
+Adjusters
+• 📧 adjuster@claimpilot.com — 🔑 adjuster123
+
+⸻
+
+📦 Tech Stack
+• Frontend: Next.js 15, Tailwind CSS, TypeScript
+• Backend: Spring Boot 3, Java 17, Spring Security, Spring Data JPA
+• Database: PostgreSQL
+• DevOps: Vercel (Frontend), AWS EC2 (Backend), Nginx, SSL (Let’s Encrypt)
+
+⸻
+
+☁️ Cloud Deployment:
+
+🔹 Frontend (Vercel)
+• Deployed at: https://claim-pilot-frontend.vercel.app
+
+🔹 Backend (AWS EC2)
+• git clone https://github.com/freeheart110/ClaimPilot.git
+• API Base URL: https://claimpilot.duckdns.org/api
+• Deployed on: Amazon EC2 instance
+
+🔹 Database (AWS RDS)
+• Hosted on: Amazon RDS (PostgreSQL)
+⸻
+
+To run the Frontend (Next.js) locally:
+
+Requirements: Node.js 18+
+
+# Clone and navigate
+
+git clone https://github.com/freeheart110/ClaimPilot-Frontend.git
+cd ClaimPilot-Frontend
+
+# Install dependencies
+
+npm install
+
+# Create a .env.local file
+
+NEXT_PUBLIC_API_BASE_URL=http://localhost:8080
+
+# Run the app
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 to use the app locally.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# To run the backend Claimpilot locally, see README at:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+https://github.com/freeheart110/ClaimPilot
 
-## Learn More
+⸻
 
-To learn more about Next.js, take a look at the following resources:
+✨ Key Features
+• 📝 Policyholder Access
+-- Submit new claims without login
+-- Real-time claim tracking without login
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+• 🔐 Role-Based Access Control
+-- Admin: Manage system, assign claims, view audit logs
+-- Adjuster: View & update assigned claims
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+• 📜 Audit Trail
+-- Automatically logs all claim changes with timestamps and user info
 
-## Deploy on Vercel
+• ⚖️ Adjuster Assignment
+-- Auto-assignment based on workload
+-- Manual reassignment by Admin
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+• ⚙️ REST API with Swagger Docs
+-- Accessible via /swagger-ui.html on the backend
